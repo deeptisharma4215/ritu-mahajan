@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.ritumahajan.com/sitemap.xml
+
+# Block sensitive pages
+Disallow: /api/
+Disallow: /_next/

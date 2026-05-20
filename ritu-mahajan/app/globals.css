@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #9F1239;
+  --accent: #F472B6;
+  --gold: #FACC15;
+}
+
+.heading-font {
+  font-family: var(--font-serif);
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #9F1239, #F472B6);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(159, 18, 57, 0.4);
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 
+              0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+/* Reduce section spacing */
+section {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+}
+
+/* Hero ko thoda bada rakho */
+section:first-of-type {
+  padding-bottom: 0rem !important;
+}
