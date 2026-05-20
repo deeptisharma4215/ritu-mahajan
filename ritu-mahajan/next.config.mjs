@@ -2,14 +2,11 @@
 const nextConfig = {
   images: {
     remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: '**',        // Sabhi external images allow (development ke liye)
-      },
+      { protocol: 'https', hostname: '**' },
     ],
   },
   experimental: {
-    cacheComponents: true,     // Next.js 16 mein PPR ke liye yeh use karo
+    cacheComponents: true,
   },
 };
 
