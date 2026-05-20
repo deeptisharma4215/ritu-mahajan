@@ -2,12 +2,13 @@
 const nextConfig = {
   images: {
     remotePatterns: [
-      { protocol: 'https', hostname: '**' },
+      {
+        protocol: 'https',
+        hostname: '**',
+      },
     ],
   },
-  experimental: {
-    cacheComponents: true,
-  },
+  cacheComponents: true,     // ← Updated (experimental nahi)
 };
 
 export default nextConfig;
